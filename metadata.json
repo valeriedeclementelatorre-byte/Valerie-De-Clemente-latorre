@@ -1,0 +1,6 @@
+{
+  "name": "Portafolio Digital",
+  "description": "Portafolio de creación de contenido visual, fotografía editorial, videos verticales y planes mensuales para marcas de belleza, bienestar y estilo de vida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
